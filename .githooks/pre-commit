@@ -1,2 +1,3 @@
 #!/bin/sh
+echo "commiting things"
 git add .
