@@ -1,0 +1,17 @@
+{
+  "name": "ci-cd",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/eslint": "^9.6.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "eslint": "^10.16.0",
+    "jiti": "^2.7.0"
+  }
+}
