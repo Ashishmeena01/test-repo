@@ -6,7 +6,6 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 app.get("/health", (_: Request, res: Response) => {
-  console.log("inside the health endpoint");
   res.json({
     status: true,
     message: "healthy",
